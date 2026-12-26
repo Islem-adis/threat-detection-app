@@ -1,0 +1,39 @@
+# Secrets - never publish
+gemini_api_key.txt
+*api_key*
+*apikey*
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.jks
+*.keystore
+credentials*
+secrets*
+
+# Logs and archives
+*.log
+*.zip
+*.rar
+*.7z
+
+# Build output
+out/
+build/
+target/
+bin/
+*.class
+*.jar
+
+# IDE and tool files (can contain local paths)
+.idea/
+.vscode/
+*.iml
+.github/modernize/
+.claude/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
